@@ -1,7 +1,21 @@
-# Live-UK-Bus-And-Train-Departure-Board-
 Changelog
 
 Here's everything new and fixed in UK Platform LED Departure Board across each update.
+
+v1.17 (21 Dec 2026)
+
+What's New
+• Stations Added for Every Line: Added full station lists and live TfL stop codes for every single line in the picker—including Victoria, Central, Jubilee, Northern, District, Bakerloo, London Overground, DLR, Chiltern Railways, and the Metropolitan line's Amersham & Chalfont branches.
+• Cleaner Arrival Progress Bar: Added a dark cutout behind APPROACH % and REWINDING so the progress text is crisp and never overlaps the green or red LED bars.
+Fixes
+• Proper Load Error & Retry Popups: Fixed a bug where failed station loads got skipped silently—now if a station fails to load, you get a clear error message with a one-click option to retry or pick a different station.
+• London Overground & DLR Routing: Fixed TfL filtering for Overground and DLR stops, plus clean switching between Metropolitan line and Chiltern Railways at Amersham and Harrow-on-the-Hill.
+
+v1.16 (20 Dec 2026)
+
+What's New
+• Live Arrival & Delay Rewind LED Bar: Added a dot-matrix progress bar right across the board that fills up in green as your train or bus gets closer to the platform (APPROACH % → ARRIVING AT PLATFORM).
+• Visual Delay Rewind: If your train or bus gets pushed back by a delay, the progress bar turns red and physically animates backward (REWINDING -Xm DELAY) to show how much time was added before resuming its approach.
 
 v1.15 (20 Dec 2026)
 
